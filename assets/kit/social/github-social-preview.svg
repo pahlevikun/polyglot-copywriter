@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Polyglot Copywriter icon github social preview">
+  <rect width="1280" height="640" fill="#14110d"/>
+  <g transform="translate(58 154) scale(0.65)"><rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
+  <g transform="translate(106 106) scale(0.586)">
+    <defs><linearGradient id="sqg0d9488" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34a59b"/><stop offset="1" stop-color="#0a766d"/></linearGradient></defs>
+    <path class="pop" d="M150 0H384L512 128V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg0d9488)"/>
+    <path class="pop d2" d="M384 0L512 128H384Z" fill="#f27b5c"/>
+    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+    <g fill="#ffffff">
+      <rect class="pop d3" x="150" y="216" width="168" height="120" rx="36"/>
+      <path class="pop d4" d="M200 330 L190 376 L246 334 Z"/>
+    </g>
+    </g>
+  </g></g>
+  <text x="449" y="307" font-family="system-ui,sans-serif" font-size="48" font-weight="650" fill="#e9e1ce">polyglot-copywriter</text>
+  <text x="449" y="374" font-family="system-ui,sans-serif" font-size="22" fill="#B2A994">Language-specific writing guidance.</text>
+</svg>
