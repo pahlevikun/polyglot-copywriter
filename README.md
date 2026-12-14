@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo-animated.svg" alt="polyglot-copywriter — language-specific writing guidance" width="100%" />
+</p>
+
 # Polyglot Copywriter
 
 A reader gives you their attention one sentence at a time — in whatever language and register they actually use. **Polyglot Copywriter** is an agent skill that earns that attention across **97 real languages**, **163 dialect overlays**, and **18 use-case structures** without inventing facts the source never supplied.
