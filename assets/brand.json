@@ -1,0 +1,23 @@
+{
+  "product": "Polyglot Copywriter",
+  "id": "polyglot-copywriter",
+  "selection": "A",
+  "tagline": "Edit across languages",
+  "workflow": [
+    "Read",
+    "Revise",
+    "Check"
+  ],
+  "colors": [
+    "#21c4bd",
+    "#007573",
+    "#0a373e",
+    "#e5f7f2"
+  ],
+  "font": "Lekuk",
+  "tier": "Full",
+  "darkIconColors": [
+    "#22494a",
+    "#142b32"
+  ]
+}
